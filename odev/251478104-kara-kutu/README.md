@@ -29,13 +29,13 @@ python server.py
 
 Tarayıcıda **`http://localhost:8080`** adresini açın. *(İsteğe bağlı canlı 2-model API kıyaslaması için `.env` içine `OPENROUTER_API_KEY` ekleyip `python eval.py --live-llm` çalıştırabilirsiniz.)*
 
-- **Canlı Demo (GitHub Pages):** **[https://arda-erdem.github.io/REPL-_QA/](https://arda-erdem.github.io/REPL-_QA/)** *(Statik istemci JEV System-1 motoru sayesinde sunucu gerektirmeden doğrudan tarayıcıda çalışır.)*
+- **Canlı Demo (GitHub Pages):** **[https://arda-erdem.github.io/REPL-_QA/odev/251478104-kara-kutu/](https://arda-erdem.github.io/REPL-_QA/odev/251478104-kara-kutu/)** *(Statik istemci JEV System-1 motoru sayesinde sunucu gerektirmeden doğrudan tarayıcıda çalışır.)*
 
 ---
 
-## 60–90 sn Canlı Demo Video
+## Canlı Demo Video
 
-- **Demo Video Linki:** *(Ekran kaydı alındıktan sonra buraya YouTube/Drive/Loom bağlantısını ekleyin)*
+- **Demo Video Linki (YouTube):** **[https://youtu.be/M58v6qYyn5k](https://youtu.be/M58v6qYyn5k)**
 - **Önerilen 60–75 sn Demo Akışı:**
   1. `http://localhost:8080` açılır, **🔊 Telsiz Sesini Aç** düğmesiyle sesli ATC radar bekleme döngüsü gösterilir.
   2. **Normal Soru (`TCAS vs Kule`):** `AVIO_TCAS_02` klibine siyah karesiz geçiş, sesli HUD, Überlingen kara kutu vaka kartı (`✅ Yap / ❌ Yapma`) ve `< 2 ms` gecikme gösterilir.
